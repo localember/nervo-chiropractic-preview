@@ -1515,6 +1515,18 @@ body.menu-open .mobile-sticky-bar { display: none !important; }
 .page-prose li { margin: 0.28em 0; }
 .page-prose a { color: var(--teal-cta); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .page-prose a.btn { text-decoration: none; }
+.page-prose a.btn-primary,
+.page-prose a.btn-primary:hover,
+.page-prose a.btn-primary:visited,
+.page-prose a.btn-primary:focus,
+.page-prose a.btn-primary:focus-visible,
+.page-prose a.btn-primary:active { color: #FFFFFF; }
+.page-prose a.btn-outline-light,
+.page-prose a.btn-outline-light:hover,
+.page-prose a.btn-outline-light:visited,
+.page-prose a.btn-outline-light:focus,
+.page-prose a.btn-outline-light:focus-visible,
+.page-prose a.btn-outline-light:active { color: #FFFFFF; }
 .page-prose img {
   width: 100%;
   max-width: 720px;
