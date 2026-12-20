@@ -1626,3 +1626,437 @@ body.menu-open .mobile-sticky-bar { display: none !important; }
   .mobile-menu-actions { grid-template-columns: 1fr; }
   .map-frame iframe { height: 240px; }
 }
+
+    section[id] {
+      scroll-margin-top: 92px;
+    }
+
+    /* Beach drone hero */
+    .hero.hero-video {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: #1a3340;
+      border-bottom: 0;
+      padding: 0;
+      min-height: calc(100svh - 78px);
+      min-height: calc(100dvh - 78px);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: #1a3340 url("/nervo-chiropractic-preview/media/hero-chiropractor-tustin-ca-poster.jpg") center / cover no-repeat;
+    }
+
+    .hero-media video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(8, 24, 32, 0.28) 0%, rgba(8, 24, 32, 0.08) 46%, rgba(8, 24, 32, 0.02) 100%);
+      pointer-events: none;
+    }
+
+    .hero-video .content-layer {
+      width: 100%;
+      padding: 36px 0 42px;
+    }
+
+    .hero-card {
+      width: min(640px, 100%);
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 28px;
+      padding: 28px 28px 22px;
+      box-shadow: 0 24px 60px rgba(8, 24, 32, 0.28);
+    }
+
+    .hero-card-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .hero-card-logo {
+      width: 92px;
+      height: 92px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 18px;
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .hero-card-name {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink-dark);
+      line-height: 1.1;
+    }
+
+    .hero-card-tag {
+      margin-top: 6px;
+      font-size: 14.5px;
+      line-height: 1.45;
+      color: var(--ink-body);
+    }
+
+    .hero-card h1 {
+      font-size: clamp(32px, 3.5vw, 46px);
+    }
+
+    .hero-card .hero-sub {
+      margin-bottom: 22px;
+    }
+
+    .hero-card .hero-ctas {
+      margin-bottom: 22px;
+    }
+
+    .hero-card .hero-trust-strip {
+      gap: 10px;
+    }
+
+    .hero-card .trust-metric {
+      background: var(--bg-mist);
+    }
+
+    /* Gonstead photo row */
+    .practice-photos {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .gonstead-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .gonstead-photo {
+      display: grid;
+      justify-items: center;
+      gap: 10px;
+      text-align: center;
+      color: var(--ink-dark);
+    }
+
+    .gonstead-photo img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 50%;
+      background: #071416;
+      box-shadow: var(--shadow-md);
+    }
+
+    .gonstead-photo span {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .gonstead-photo:hover span {
+      color: var(--teal-cta);
+    }
+
+    .portrait-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .portrait-pair img,
+    .practice-collage img,
+    .film-still img {
+      width: 100%;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    .portrait-pair img {
+      aspect-ratio: 1;
+      height: auto;
+    }
+
+    .practice-collage {
+      margin-top: 18px;
+    }
+
+    .practice-collage img {
+      aspect-ratio: 16 / 9;
+    }
+
+    .practice-collage figcaption,
+    .film-still figcaption,
+    .office-grid figcaption {
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-dark);
+      font-family: var(--font-display);
+    }
+
+    /* Film + X-ray still */
+    .film-section {
+      background: var(--bg-page);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .film-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .yt-facade {
+      position: relative;
+      display: block;
+      width: 100%;
+      margin-top: 18px;
+      padding: 0;
+      border: 0;
+      border-radius: 20px;
+      overflow: hidden;
+      cursor: pointer;
+      background: #0c1c22;
+      aspect-ratio: 16 / 9;
+    }
+
+    .yt-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .yt-play {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 74px;
+      height: 52px;
+      transform: translate(-50%, -50%);
+      background: #ff0033;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    .yt-play::before {
+      content: "";
+      position: absolute;
+      left: 30px;
+      top: 16px;
+      border-style: solid;
+      border-width: 10px 0 10px 18px;
+      border-color: transparent transparent transparent #fff;
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      margin-top: 18px;
+      aspect-ratio: 16 / 9;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .film-still img {
+      aspect-ratio: 16 / 9;
+    }
+
+    /* Photo condition cards */
+    .conditions-grid.photo-conditions {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .condition-card.has-photo {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .condition-photo {
+      display: block;
+      aspect-ratio: 1;
+      overflow: hidden;
+      background: var(--bg-mist);
+    }
+
+    .condition-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      max-width: none;
+    }
+
+    .condition-card-body {
+      padding: 18px 18px 22px;
+    }
+
+    .condition-card-body h3 {
+      margin-bottom: 8px;
+    }
+
+    /* Office gallery */
+    .office-section {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .office-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .office-grid figure {
+      margin: 0;
+    }
+
+    .office-grid img,
+    .page-prose .office-grid img {
+      width: 100%;
+      height: 190px;
+      max-width: none;
+      margin: 0;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    .office-more {
+      margin-top: 22px;
+    }
+
+    .page-prose .office-grid.office-grid-page {
+      grid-template-columns: 1fr 1fr;
+      margin: 0 0 18px;
+    }
+
+    .page-prose .office-grid.office-grid-page img {
+      height: 230px;
+    }
+
+    .footer-badge {
+      display: block;
+      width: min(280px, 100%);
+      height: auto;
+      margin: 0 0 22px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 8px;
+    }
+
+    .blog-card-media {
+      display: block;
+      margin: -22px -22px 14px;
+      border-radius: 16px 16px 0 0;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .blog-card-media img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      max-width: none;
+    }
+
+    @media (max-width: 1080px) {
+      .gonstead-photo-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .film-grid,
+      .portrait-pair {
+        grid-template-columns: 1fr;
+      }
+      .office-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .conditions-grid.photo-conditions {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero.hero-video {
+        display: block;
+        min-height: 0;
+      }
+
+      .hero-media {
+        position: relative;
+        inset: auto;
+        height: 54vw;
+        min-height: 220px;
+      }
+
+      .hero-scrim {
+        background: linear-gradient(180deg, rgba(8, 24, 32, 0.05), rgba(8, 24, 32, 0.18));
+      }
+
+      .hero-video .content-layer {
+        padding: 0 0 28px;
+        margin-top: -36px;
+      }
+
+      .hero-card {
+        padding: 18px 16px 16px;
+        border-radius: 22px;
+      }
+
+      .hero-card-logo {
+        width: 72px;
+        height: 72px;
+      }
+
+      .hero-card-name {
+        font-size: 22px;
+      }
+
+      .hero-card .hero-trust-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .gonstead-photo-grid,
+      .conditions-grid.photo-conditions,
+      .portrait-pair {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .office-grid img,
+      .page-prose .office-grid img {
+        height: 140px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-media video {
+        display: none;
+      }
+    }
+
